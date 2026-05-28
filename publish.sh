@@ -13,6 +13,15 @@ cd "$ROOT_DIR"
 # Build CSS artifacts. --force keeps legacy lint warnings from aborting the build.
 ./node_modules/grunt-cli/bin/grunt dist-less --force
 
+# Grunt cssmin uses an old clean-css that fails on modern Node and leaves stale *.min.css.
+minify_css() {
+	local src="$1"
+	local dest="$2"
+	npx --yes clean-css-cli@5.6.3 "$src" -o "$dest"
+}
+minify_css "$ROOT_DIR/dist/css/bootstrap-material-design.css" "$ROOT_DIR/dist/css/bootstrap-material-design.min.css"
+minify_css "$ROOT_DIR/dist/css/bootstrap-material-design-designer.css" "$ROOT_DIR/dist/css/bootstrap-material-design-designer.min.css"
+
 # Publish exact mappings requested by WebStarts.
 cp "$ROOT_DIR/dist/css/bootstrap-material-design.css" "$TARGET_DIR/bootstrap-material-design-designer.min.css"
 cp "$ROOT_DIR/dist/css/bootstrap-material-design.min.css" "$TARGET_DIR/bootstrap-material-design.min.css"
