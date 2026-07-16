@@ -350,8 +350,10 @@
       margin-top: 5px;
     }
   }
-.edit-style-options-container .title { font-size: 13px !important; margin: 0 !important; font-weight: inherit; color: unquote("var(--brand-primary)") }
+  .bg-thumb-preview-container .title, .edit-style-options-container .title { font-size: 13px !important; margin: 0 !important; font-weight: inherit; color: unquote("var(--brand-primary)") }
 .edit-style-options-container .title + .edit-style-options-content { margin-top: 5px; padding-top: 5px; /* border-top: 1px solid #ccc; */ }
+
+
 
 /* Panels */
 .panel-popup {
@@ -1245,6 +1247,42 @@ ul.unlist, ol.unlist {
 *[class*=wseft-] {
     line-height: 1;
     vertical-align: middle;
+}
+
+// Conversation bubbles. Reusable anywhere a .chat-window is rendered
+// (AI Schema Builder popup, dashboard setup wizard, etc.) -- not tied to a popup.
+.chat-window {
+	.chat-bubble {
+		border-radius: unquote("var(--border-radius-standard)");
+		border-width: 1px;
+		border-style: solid;
+
+		&.bubble-ai {
+			background-color: #fff;
+			border-color: #eee;
+		}
+		&.bubble-user {
+			background-color: #eee;
+			border-color: #ddd;
+		}
+	}
+}
+
+.ai-text-popup {
+	.window-body {
+		background-color: rgba(0,0,0,.04);
+	}
+}
+
+// Dashboard "Let's setup your site" chat-style wizard.
+.setup-chat {
+	.setup-step-actions .btn {
+		margin: 0;
+	}
+}
+
+.setup-recap-list {
+	list-style: none;
 }
 
 #beacon-container .Beacon > div {

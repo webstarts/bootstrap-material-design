@@ -212,6 +212,7 @@ $selectize-caret-margin-rtl: 0 4px 0 -2px !default;
   overflow: hidden;
   position: relative;
   z-index: 1;
+  gap: 3px;
 
   .selectize-control.multi &.has-items {
     $padding-x: 5px !default;
@@ -251,7 +252,7 @@ $selectize-caret-margin-rtl: 0 4px 0 -2px !default;
   }
   .selectize-control.multi & > div {
     cursor: pointer;
-    margin: 0 $selectize-margin-item-x 0 0;
+    /*margin: 0 $selectize-margin-item-x 0 0;*/
     padding: $selectize-padding-item-y $selectize-padding-item-x;
     background: unquote("var(--brand-primary)");
     color: $selectize-color-item-text;
