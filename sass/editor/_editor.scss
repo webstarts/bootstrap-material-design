@@ -969,6 +969,13 @@ align-items: center;
 	transform: rotate(90deg);
 }
 
+.dropdown-menu.text-editor-dropdown>.active>a,
+.dropdown-menu.text-editor-dropdown>.active>a:focus,
+.dropdown-menu.text-editor-dropdown>.active>a:hover {
+	background-color: rgba(153, 153, 153, 0.15);
+	color: var(--brand-primary);
+}
+
 /* Phone */
 @media (max-width: $grid-float-breakpoint-max) {
 	#editFrames {
