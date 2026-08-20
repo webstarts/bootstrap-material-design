@@ -1084,6 +1084,14 @@ body .container-fluid .jumbotron-whatsapp {
   top: 50%;
   left: 50%;
 }
+.btn.btn-fab.btn-fab-sm.i.fa,
+.input-group-btn .btn.btn-fab.btn-fab-sm.i.fa,
+.btn.btn-fab.btn-fab-sm i.material-icons,
+.input-group-btn .btn.btn-fab.btn-fab-sm i.material-icons,
+.btn.btn-fab.btn-fab-sm i.icon,
+.input-group-btn .btn.btn-fab.btn-fab-sm i.icon {
+  font-size: 0.625em;
+}
 .btn.btn-fab i.material-icons,
 .input-group-btn .btn.btn-fab i.material-icons,
 .btn.btn-fab i.fa,
