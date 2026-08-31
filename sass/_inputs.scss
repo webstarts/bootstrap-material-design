@@ -511,16 +511,100 @@ textarea.auto-resize {
 // Keep the country selector aligned with the editable portion of a floating
 // phone field instead of overlapping its label.
 .form-group.label-floating.form-group-phone {
+  label, label.control-label {
+    transform: translate(60px, 16px) scale(1);
+  }
+
+  &.is-focused label.control-label, &:not(.is-empty) label.control-label {
+    transform: translate(60px, 7px) scale(0.75);
+  }
+
   .intl-tel-input {
     width: 100%;
 
     .form-control {
-      padding-left: 52px!important;
+      padding-left: 60px!important;
     }
 
     .flag-container {
       top: 20px;
+      z-index: 2;
     }
+
+    .selected-flag {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 6px;
+      min-width: 48px;
+      height: 100%;
+      padding: 0 12px 0 8px;
+      background: transparent;
+    }
+
+    .iti-flag {
+      display: block;
+      width: 24px;
+      height: 24px;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border-radius: 50%;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+    }
+
+    .selected-flag .iti-arrow {
+      position: static;
+      flex-shrink: 0;
+      width: 0;
+      height: 0;
+      margin-top: 2px;
+      border-left: 4px solid transparent;
+      border-right: 4px solid transparent;
+      border-top: 5px solid rgba(0, 0, 0, 0.62);
+    }
+
+    &.open .selected-flag .iti-arrow {
+      border-top: 0;
+      border-bottom: 5px solid rgba(0, 0, 0, 0.62);
+    }
+  }
+}
+
+.business-profile-phone-country-dropdown {
+  position: absolute;
+  z-index: 3000;
+
+  .dropdown-menu {
+    display: block;
+    position: static;
+    width: 100%;
+    max-height: 260px;
+    overflow-y: auto;
+
+    > .active > a,
+    > .active > a:focus,
+    > .active > a:hover {
+      color: $brand-primary;
+      background-color: rgba(153, 153, 153, 0.1);
+    }
+  }
+
+  .flag {
+    min-width: 28px;
+    min-height: 28px;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    border-radius: 50%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .phone-country-dial-code {
+    flex-shrink: 0;
+    white-space: nowrap;
   }
 }
 

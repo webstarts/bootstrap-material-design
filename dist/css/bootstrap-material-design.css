@@ -3234,14 +3234,111 @@ textarea.auto-resize {
 .form-group.label-floating.is-focused .input-group .form-control[type="number"] + .input-group-addon.pos-right {
   padding-right: 25px!important;
 }
+.form-group.label-floating.form-group-phone label,
+.form-group.label-floating.form-group-phone label.control-label {
+  -webkit-transform: translate(60px, 16px) scale(1);
+      -ms-transform: translate(60px, 16px) scale(1);
+       -o-transform: translate(60px, 16px) scale(1);
+          transform: translate(60px, 16px) scale(1);
+}
+.form-group.label-floating.form-group-phone.is-focused label.control-label,
+.form-group.label-floating.form-group-phone:not(.is-empty) label.control-label {
+  -webkit-transform: translate(60px, 7px) scale(0.75);
+      -ms-transform: translate(60px, 7px) scale(0.75);
+       -o-transform: translate(60px, 7px) scale(0.75);
+          transform: translate(60px, 7px) scale(0.75);
+}
 .form-group.label-floating.form-group-phone .intl-tel-input {
   width: 100%;
 }
 .form-group.label-floating.form-group-phone .intl-tel-input .form-control {
-  padding-left: 52px!important;
+  padding-left: 60px!important;
 }
 .form-group.label-floating.form-group-phone .intl-tel-input .flag-container {
   top: 20px;
+  z-index: 2;
+}
+.form-group.label-floating.form-group-phone .intl-tel-input .selected-flag {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: start;
+  -webkit-justify-content: flex-start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  gap: 6px;
+  min-width: 48px;
+  height: 100%;
+  padding: 0 12px 0 8px;
+  background: transparent;
+}
+.form-group.label-floating.form-group-phone .intl-tel-input .iti-flag {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  -webkit-background-size: cover;
+          background-size: cover;
+  border-radius: 50%;
+  -webkit-box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+          box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.form-group.label-floating.form-group-phone .intl-tel-input .selected-flag .iti-arrow {
+  position: static;
+  -webkit-flex-shrink: 0;
+      -ms-flex-negative: 0;
+          flex-shrink: 0;
+  width: 0;
+  height: 0;
+  margin-top: 2px;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid rgba(0, 0, 0, 0.62);
+}
+.form-group.label-floating.form-group-phone .intl-tel-input.open .selected-flag .iti-arrow {
+  border-top: 0;
+  border-bottom: 5px solid rgba(0, 0, 0, 0.62);
+}
+.business-profile-phone-country-dropdown {
+  position: absolute;
+  z-index: 3000;
+}
+.business-profile-phone-country-dropdown .dropdown-menu {
+  display: block;
+  position: static;
+  width: 100%;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.business-profile-phone-country-dropdown .dropdown-menu > .active > a,
+.business-profile-phone-country-dropdown .dropdown-menu > .active > a:focus,
+.business-profile-phone-country-dropdown .dropdown-menu > .active > a:hover {
+  color: #03a9f4;
+  background-color: rgba(153, 153, 153, 0.1);
+}
+.business-profile-phone-country-dropdown .flag {
+  min-width: 28px;
+  min-height: 28px;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  border-radius: 50%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  -webkit-background-size: cover;
+          background-size: cover;
+}
+.business-profile-phone-country-dropdown .phone-country-dial-code {
+  -webkit-flex-shrink: 0;
+      -ms-flex-negative: 0;
+          flex-shrink: 0;
+  white-space: nowrap;
 }
 .form-group.search-field {
   position: relative;
