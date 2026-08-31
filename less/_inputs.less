@@ -506,6 +506,22 @@ textarea.auto-resize {
 
 }
 
+// Keep the country selector aligned with the editable portion of a floating
+// phone field instead of overlapping its label.
+.form-group.label-floating.form-group-phone {
+  .intl-tel-input {
+    width: 100%;
+
+    .form-control {
+      padding-left: 52px!important;
+    }
+
+    .flag-container {
+      top: 20px;
+    }
+  }
+}
+
 .form-group.search-field {
   position: relative;
   margin-bottom: 0;
