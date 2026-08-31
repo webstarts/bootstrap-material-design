@@ -3255,7 +3255,7 @@ textarea.auto-resize {
   padding-left: 60px!important;
 }
 .form-group.label-floating.form-group-phone .intl-tel-input .flag-container {
-  top: 20px;
+  top: 0;
   z-index: 2;
 }
 .form-group.label-floating.form-group-phone .intl-tel-input .selected-flag {
