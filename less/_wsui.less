@@ -1382,6 +1382,17 @@ ul.unlist, ol.unlist {
 /* Loader */
 
 /* Dashboard Leads app (Contacts list parity) */
+.ws-lead-details-grid {
+  display: grid;
+  grid-template-columns: ~"repeat(2, minmax(0, 1fr))";
+}
+
+@media (max-width: 480px) {
+  .ws-lead-details-grid {
+    grid-template-columns: ~"minmax(0, 1fr)";
+  }
+}
+
 .ws-leads-app__store-header {
   padding: 20px;
 }
