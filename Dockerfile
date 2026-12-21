@@ -1,4 +1,4 @@
-FROM node:18-bookworm
+FROM node:22-bookworm
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
@@ -11,7 +11,7 @@ WORKDIR /work
 RUN npm install -g bower grunt-cli
 
 COPY package.json package-lock.json* ./
-# Legacy PhantomJS dependency has no arm64 binary; skip install scripts for containerized dev builds.
+# Skip lifecycle scripts and browser downloads for containerized development builds.
 RUN npm install --ignore-scripts
 
 COPY . .

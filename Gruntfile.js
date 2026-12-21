@@ -525,7 +525,8 @@ module.exports = function (grunt) {
         command: "rm -rf .build.* versions.json package.js"
       },
       "meteor-test": {
-        command: "node_modules/.bin/spacejam --mongo-url mongodb:// test-packages ./"
+        // Optional Meteor tests use a separately installed Spacejam CLI on PATH.
+        command: "spacejam --mongo-url mongodb:// test-packages ./"
       },
       "meteor-publish": {
         command: [
